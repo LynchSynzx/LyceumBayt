@@ -1,0 +1,61 @@
+
+# ==========================================
+# LYCEUMBAYT — GITIGNORE
+# ==========================================
+
+# --- Operating system ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.Trash-*
+.Trashes/
+
+# --- Obsidian temporary files ---
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.trash/
+
+# --- Obsidian plugin binaries and local settings ---
+# Install plugins separately on each device.
+.obsidian/plugins/
+
+# --- Local library: books and large documents ---
+91 - LOCAL LIBRARY/
+**/91 - LOCAL LIBRARY/
+
+# Also ignore common ebook formats outside the local library.
+*.epub
+*.mobi
+*.azw
+*.azw3
+
+# --- Large documents (optional policy) ---
+# Uncomment if you want ALL PDFs excluded from Git.
+# *.pdf
+
+# --- Temporary and backup files ---
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# --- Application caches ---
+.cache/
+.cache-*/
+__pycache__/
+*.log
+
+# --- Sensitive local files ---
+.env
+.env.*
+*.pem
+*.key
+secrets/
+private/
+
+# --- GitSync / local app data ---
+# Do not add Git credentials or PATs to the repository.
+ 

@@ -59,5 +59,4 @@ private/
 # --- GitSync / local app data ---
 # Do not add Git credentials or PATs to the repository.
  
-
-/Source Learning.md
+.obsidian

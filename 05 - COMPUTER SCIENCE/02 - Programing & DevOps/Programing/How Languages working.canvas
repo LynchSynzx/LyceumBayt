@@ -12,7 +12,7 @@
 		{"id":"8d8e9cf2226be918","type":"text","text":"Error Handler","x":200,"y":260,"width":250,"height":60},
 		{"id":"54a61cddf68fa7a1","type":"text","text":"**Bahasa pemrograman** = Jembatan komunikasi antara manusia dengan komputer","x":260,"y":-640,"width":480,"height":80},
 		{"id":"4d410415f7bc59ca","type":"text","text":"Progaming Languges","x":375,"y":-480,"width":250,"height":67},
-		{"id":"12c8d30d66bef99d","type":"text","text":"[[Introduction Programing#^9844e3]]","x":-320,"y":-300,"width":330,"height":67}
+		{"id":"12c8d30d66bef99d","type":"text","text":"[[Introduction Programing#^9844e3|How languages compiler working?]]\n","x":-320,"y":-300,"width":330,"height":67}
 	],
 	"edges":[
 		{"id":"253fea1510b978c1","fromNode":"d9105f4d7beb80a0","fromSide":"bottom","toNode":"fecee01a68f4f3ec","toSide":"top"},

@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"54a61cddf68fa7a1","type":"text","text":"**Bahasa pemrograman** = Jembatan komunikasi antara manusia dengan komputer","x":-360,"y":-280,"width":480,"height":80},
+		{"id":"d9105f4d7beb80a0","x":-485,"y":-120,"width":250,"height":60,"type":"text","text":"Human Writing Code Compiler languages"},
+		{"id":"fecee01a68f4f3ec","x":-485,"y":0,"width":250,"height":60,"type":"text","text":"Proograming Language"},
+		{"id":"40fa13f43a8e877f","x":-485,"y":120,"width":250,"height":60,"type":"text","text":"Computer"}
+	],
+	"edges":[
+		{"id":"c9b297d0c58a6194","fromNode":"54a61cddf68fa7a1","fromSide":"bottom","toNode":"d9105f4d7beb80a0","toSide":"top"},
+		{"id":"253fea1510b978c1","fromNode":"d9105f4d7beb80a0","fromSide":"bottom","toNode":"fecee01a68f4f3ec","toSide":"top"},
+		{"id":"64fe0ac4991b8304","fromNode":"fecee01a68f4f3ec","fromSide":"bottom","toNode":"40fa13f43a8e877f","toSide":"top"}
+	]
+}

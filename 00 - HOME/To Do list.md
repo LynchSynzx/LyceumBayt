@@ -1,8 +1,8 @@
 # 水曜日
 
 ## 朝から昼まで
-- [ ] bangun pagi
-- [ ] masak dan sarapan pagi
+- [x] bangun pagi
+- [x] masak dan sarapan pagi
 - [ ] berangkat sekolah
 - [ ] manka siang
 - [ ] review anki

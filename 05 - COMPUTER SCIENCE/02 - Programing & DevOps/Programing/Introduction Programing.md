@@ -21,6 +21,8 @@ dan lain lain.
 ## Bagaimana cara kerja bahasa program?  
 Semuanya dimulai dari seorang Devlopers menulis sebuah kode baris intruksi dan mengekspresikan logika dan niat mereka dalam bahasa pemrograman. Yang ditulis di TextEditor, atau Integrated Development Envirenment (IDE). Yang dimana sebuah baris kode, ditulis dan di intruksikan lewat sana.
 
+[[05 - COMPUTER SCIENCE/02 - Programing & DevOps/Programing/How Languages working.canvas#12c8d30d66bef99d|How Languages working.canvas (Text node)]] ^9844e3
+
 **Compilation vs Intepratation**  
 Setelah semua kode ditulis bahasa pemrograman akan di compiled atau interpreter. Maksud dari compiled adalah semua baris kode di kompilasi seperti C++ mengubah  
 seluruh baris kode menjadi sebuah biner yang dapat dibaca mesin sebelum di eksekusi. Bahasa yang di interpretasikan seperti python menerjemahkan baris kode dalam  

@@ -1,13 +1,23 @@
 {
 	"nodes":[
-		{"id":"54a61cddf68fa7a1","type":"text","text":"**Bahasa pemrograman** = Jembatan komunikasi antara manusia dengan komputer","x":-360,"y":-280,"width":480,"height":80},
-		{"id":"d9105f4d7beb80a0","x":-485,"y":-120,"width":250,"height":60,"type":"text","text":"Human Writing Code Compiler languages"},
-		{"id":"fecee01a68f4f3ec","x":-485,"y":0,"width":250,"height":60,"type":"text","text":"Proograming Language"},
-		{"id":"40fa13f43a8e877f","x":-485,"y":120,"width":250,"height":60,"type":"text","text":"Computer"}
+		{"id":"4d410415f7bc59ca","type":"text","text":"Programing Language","x":70,"y":-360,"width":250,"height":60},
+		{"id":"54a61cddf68fa7a1","type":"text","text":"**Bahasa pemrograman** = Jembatan komunikasi antara manusia dengan komputer","x":-45,"y":-520,"width":480,"height":80},
+		{"id":"12c8d30d66bef99d","type":"text","text":"how compiled languages ​​work","x":-295,"y":-300,"width":330,"height":50},
+		{"id":"40fa13f43a8e877f","type":"text","text":"Sytax Analyzer","x":-360,"y":60,"width":250,"height":60},
+		{"id":"56bcb799a617f576","type":"text","text":"Intermediate Code Generator","x":-360,"y":160,"width":250,"height":60},
+		{"id":"fecee01a68f4f3ec","type":"text","text":"Lexical Analyzer","x":-360,"y":-40,"width":250,"height":60},
+		{"id":"d9105f4d7beb80a0","type":"text","text":"Source Code","x":-360,"y":-140,"width":250,"height":50},
+		{"id":"33755821fb6b3b10","x":-360,"y":260,"width":250,"height":60,"type":"text","text":"Mechine Independent Code Optimiser"},
+		{"id":"55eb5c3841a8f382","x":-360,"y":360,"width":250,"height":60,"type":"text","text":"Code Genarator"}
 	],
 	"edges":[
-		{"id":"c9b297d0c58a6194","fromNode":"54a61cddf68fa7a1","fromSide":"bottom","toNode":"d9105f4d7beb80a0","toSide":"top"},
 		{"id":"253fea1510b978c1","fromNode":"d9105f4d7beb80a0","fromSide":"bottom","toNode":"fecee01a68f4f3ec","toSide":"top"},
-		{"id":"64fe0ac4991b8304","fromNode":"fecee01a68f4f3ec","fromSide":"bottom","toNode":"40fa13f43a8e877f","toSide":"top"}
+		{"id":"64fe0ac4991b8304","fromNode":"fecee01a68f4f3ec","fromSide":"bottom","toNode":"40fa13f43a8e877f","toSide":"top"},
+		{"id":"ef372368aaee223c","fromNode":"4d410415f7bc59ca","fromSide":"bottom","toNode":"12c8d30d66bef99d","toSide":"top"},
+		{"id":"acd58c4071424db5","fromNode":"12c8d30d66bef99d","fromSide":"bottom","toNode":"d9105f4d7beb80a0","toSide":"top"},
+		{"id":"b4fb56c878ced35b","fromNode":"54a61cddf68fa7a1","fromSide":"bottom","toNode":"4d410415f7bc59ca","toSide":"top"},
+		{"id":"336d1934058f22a3","fromNode":"40fa13f43a8e877f","fromSide":"bottom","toNode":"56bcb799a617f576","toSide":"top"},
+		{"id":"3be437c527bb8efa","fromNode":"56bcb799a617f576","fromSide":"bottom","toNode":"33755821fb6b3b10","toSide":"top"},
+		{"id":"64e3496a5d4c4148","fromNode":"33755821fb6b3b10","fromSide":"bottom","toNode":"55eb5c3841a8f382","toSide":"top"}
 	]
 }

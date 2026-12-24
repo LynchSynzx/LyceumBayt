@@ -1,4 +1,4 @@
-# 水曜日
+# 金曜日
 ## 朝から昼まで
 - [x] bangun pagi
 - [x] masak dan sarapan pagi

@@ -21,7 +21,10 @@ dan lain lain.
 ## Bagaimana cara kerja bahasa program?  
 <p align="justify">Semuanya dimulai dari seorang Devlopers menulis sebuah kode baris intruksi dan mengekspresikan logika dan niat mereka dalam bahasa pemrograman. Yang ditulis di TextEditor, atau Integrated Development Envirenment (IDE). Yang dimana sebuah baris kode, ditulis dan di intruksikan lewat sana.</p>
 ### Jenis Jenis Bahasa Pemrograman
-
+<p align="justify">Selain dibedakan dari cara eksekusinya, bahasa pemrograman di dalam ilmu komputer juga diklasifikasikan ke dalam beberapa kategori berdasarkan cara kerja penerjemahnya, tingkat kedekatannya dengan mesin, serta paradigma (gaya penulisan) kodenya.</p>
+1. Berdasarkar Cara kerja Eksekusi
+	Dalam bahasa pemrograman, **eksekusi** adalah ==proses saat komputer atau mesin maya membaca instruksi kode program dan benar-benar menjalankan tindakan yang diperintahkan di dalamnya==. Istilah ini umumnya dipakai bergantian dengan "menjalankan" (_run_).
+		1. 
 
 [[05 - COMPUTER SCIENCE/02 - Programing & DevOps/Programing/How Languages working.canvas#12c8d30d66bef99d|How languages compiler working?]] ^9844e3
 

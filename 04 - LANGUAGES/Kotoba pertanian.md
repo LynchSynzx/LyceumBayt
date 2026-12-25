@@ -20,3 +20,26 @@ Kosakata Proses Pertanian (Bahasa Jepang - Hiragana - Bahasa Indonesia)
 19. 受粉 (じゅふん) : Penyerbukan
 20. 収穫 (しゅうかく) : Panen
 
+Tanah dan pupuk (土と肥料)
+
+
+日本語 (Kanji/Katakana)	ひらがな (Hiragana)	Arti Indonesia
+土壌	どじょう	Tanah
+畑土 (sebelumnya tertulis はたけっち)	はたけつち	Tanah ladang
+砂 (sebelumnya hilang)	すな	Pasir (sebelumnya Pasit)
+粘土	ねんど	Tanah liat
+水はけ	みずはけ	Drainase
+排水	はいすい	Pembuangan air
+保水性	ほすいせい	Kemampuan menahan air (sebelumnya alt)
+肥料	ひりょう	Pupuk
+化学肥料	かがくひりょう	Pupuk kimia (sebelumnya komta)
+有機肥料	ゆうきひりょう	Pupuk organik
+堆肥	たいひ	Kompos
+石灰 (sebelumnya hilang)	せっかい	Kapur pertanian
+元肥	もとごえ	Pupuk dasar (sebelumnya damar)
+窒素	ちっそ (sebelumnya もっそ)	Nitrogen
+リン酸	リンさん	Fosfat
+カリウム	カリウム	Kalium
+酸性	さんせい	Asam
+アルカリ性	アルカリせい	Basa
+土壌消毒	どじょうしょうどく	Sterilisasi tanah (sebelumnya Sterilisast)

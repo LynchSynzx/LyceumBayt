@@ -43,3 +43,5 @@ Tanah dan pupuk (土と肥料)
 酸性	さんせい	Asam
 アルカリ性	アルカリせい	Basa
 土壌消毒	どじょうしょうどく	Sterilisasi tanah (sebelumnya Sterilisast)
+
+

@@ -45,3 +45,147 @@ Tanah dan pupuk (土と肥料)
 土壌消毒	どじょうしょうどく	Sterilisasi tanah (sebelumnya Sterilisast)
 
 
+Bagian tanaman (植物の部位)
+日本語 (Kanji/Katakana)	ひらがな (Hiragana)	Arti Indonesia
+根 (sebelumnya hilang)	ね	Akar
+主根 (sebelumnya 主機)	しゅこん	Akar utama
+側根 (sebelumnya hilang)	そっこん	Akar samping
+茎	くき	Batang
+葉	は (sebelumnya 12)	Daun
+花	はな	Bunga
+花びら	はなびら	Kelopak bunga
+つぼみ	つぼみ	Kuncup
+芽	め	Tunas
+新芽	しんめ	Tunas baru
+果実	かじつ	Buah
+種子	しゅし	Biji (sebelumnya Bijl)
+枝 (sebelumnya 技)	えだ	Cabang
+幹	みき	Batang pohon
+葉脈 (sebelumnya hilang)	ようみゃく	Tulang daun
+花粉	かふん	Serbuk sari (sebelumnya sart)
+根元 (sebelumnya 模元)	ねもと	Pangkal akar
+葉先 (sebelumnya 集先)	はさき	Ujung daun
+
+4. Hama dan penyakit tanaman
+
+害虫
+
+ひらがな
+
+日本語
+
+がいちゅう
+
+病害虫
+
+ぴょうがいちゅう
+
+殺虫剤
+
+さっちゅうざい
+
+のうやく
+
+殺菌剤
+
+さっきんざい
+
+除草剤
+
+じょそうざい
+
+虫食い
+
+カビ
+
+むしくい
+
+カピ
+
+腐敗
+
+ふはい
+
+うどんこ病
+
+べと病
+
+根腐れ
+
+姜れる
+
+枯れる
+
+斑点
+
+食害
+
+予防
+
+消毒
+
+希釈
+
+Arti Indonesia
+
+Hama serangga
+
+Hama dan perryakit
+
+Pestisida
+
+Insektisida
+
+Fungisida
+
+Herbtzida
+
+Bekas gigan serangga
+
+Pembusukan
+
+うどんこぴょう
+
+Penyakit embun tepung
+
+Penyakit downy mildew
+
+べとぴょう
+
+Busuk akar
+
+ねぐされ
+
+Layu
+
+しおれる
+
+Mengering
+
+かれる
+
+Bercak
+
+はんてん
+
+しょくがい
+
+Kerusakan akibat hama
+
+よぼう
+
+Pencegahun
+
+しょうどく
+
+Disinfeksi
+
+きしゃく
+
+Pengenceran
+
+散布
+
+さんぶ
+
+Penyemprotan

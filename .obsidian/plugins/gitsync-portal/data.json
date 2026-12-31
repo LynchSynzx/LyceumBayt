@@ -7,7 +7,7 @@
   "lineHeight": 1.7,
   "contentWidth": 900,
   "paragraphSpacing": 1,
-  "dashboardScrollTop": 1,
+  "dashboardScrollTop": 100,
   "quizProgress": {},
   "syncRepository": "LynchSynzx/LyceumBayt",
   "syncBranch": "main",

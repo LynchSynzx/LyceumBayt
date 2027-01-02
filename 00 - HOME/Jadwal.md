@@ -56,12 +56,12 @@ INTENSIVE MODE — High Energy
 
 Choose ONE:
 
-- Mathematics: algebra and problem solving.
-- Physics: mechanics and numerical exercises.
-- Chemistry: chemical calculations.
-- Programming: Python practical project.
-- SysAdmin: Linux services and networking lab.
-- Cybersecurity: authorized practical lab.
+- Mathematics
+- Physics
+- Chemistry
+- Programming
+- SysAdmin
+- Cybersecurity
 
 22.30–23.00: Break and wind down.
 

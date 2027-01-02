@@ -62,6 +62,7 @@ Choose ONE:
 - Programming
 - SysAdmin
 - Cybersecurity
+- Computer
 
 22.30–23.00: Break and wind down.
 
